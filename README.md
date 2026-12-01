@@ -2,7 +2,7 @@
 
 <p align="center">
     <img src="https://img.shields.io/badge/software%20dev-653FC2?style=for-the-badge">
-    <img src="https://img.shields.io/badge/rep.%20estudiantil-7A38B0?style=for-the-badge">
+    <img src="https://img.shields.io/badge/estudiante-7A38B0?style=for-the-badge">
     <img src="https://img.shields.io/badge/jjcc-9F2B68?style=for-the-badge">
 </p>
 
